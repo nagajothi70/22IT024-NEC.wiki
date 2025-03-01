@@ -47,6 +47,10 @@ docker pull nginx
 
 ![image](https://github.com/user-attachments/assets/edfac473-e436-4663-a7b3-a75fb5216a8b)
 
+![image](https://github.com/user-attachments/assets/57f0632e-3a6b-401e-b27f-4154993171ac)
+![image](https://github.com/user-attachments/assets/90903894-0d26-4010-863f-227bf94089cd)
+
+
 
 
 
