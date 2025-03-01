@@ -17,7 +17,7 @@ docker pull nginx
 
 
 
-![image](https://github.com/user-attachments/assets/8de7accc-652f-405b-8de3-64525d24e960)
+
 
 
 
