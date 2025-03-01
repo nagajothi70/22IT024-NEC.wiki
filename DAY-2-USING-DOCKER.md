@@ -6,7 +6,7 @@ DOCKER VERSION
 ![image](https://github.com/user-attachments/assets/188b9729-4c4e-4c01-b2a2-68a2c734af09)
 
 
-TO SEE DOCKER IMAGES 
+STEP 2: DOCKER IMAGES AND CONTAINERS
 ![image](https://github.com/user-attachments/assets/6132c4c6-b557-4678-9adf-c8bbcdb172e7)
 
 
@@ -14,6 +14,38 @@ TO SEE DOCKER IMAGES
 
 docker pull nginx
 ![image](https://github.com/user-attachments/assets/106b88e0-e6c1-4c44-b6a1-11dd57c5421b)
+
+
+![image](https://github.com/user-attachments/assets/709ca04f-1cfa-42be-bca2-22b644104a2b)
+
+
+![image](https://github.com/user-attachments/assets/a49d1686-9be3-4e60-8d54-2d7263632cd5)
+
+
+![image](https://github.com/user-attachments/assets/f778b5d0-a26a-4b83-948f-da0ff409394a)
+
+
+
+![image](https://github.com/user-attachments/assets/a814afa7-81cb-4d08-9580-9cb42c9d9770)
+
+
+![image](https://github.com/user-attachments/assets/6526ed30-5322-4081-8144-5ab45437dc4f)
+
+
+![image](https://github.com/user-attachments/assets/8f18f299-fd79-49a0-869a-d7cb23c08c14)
+
+
+![image](https://github.com/user-attachments/assets/ae562d0d-61ec-4862-87d8-d99936b20e76)
+
+
+![image](https://github.com/user-attachments/assets/fed9701d-9a9c-4c00-8434-c2abfa319140)
+
+
+![image](https://github.com/user-attachments/assets/680f499e-ce47-4d0d-a658-fbebb079e688)
+![image](https://github.com/user-attachments/assets/63f77e3a-9ac9-4854-af5a-3dd45468bc90)
+
+
+![image](https://github.com/user-attachments/assets/edfac473-e436-4663-a7b3-a75fb5216a8b)
 
 
 
