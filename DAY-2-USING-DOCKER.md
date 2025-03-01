@@ -75,6 +75,14 @@ docker login logout
 ![image](https://github.com/user-attachments/assets/534a92dc-ac7b-4e5b-80b7-1a533b9cceb9)
 
 
+python versions
+![image](https://github.com/user-attachments/assets/8d00a54b-3353-4bea-9ce9-57a68788aebc)
+
+
+flask code 
+![image](https://github.com/user-attachments/assets/ee40afe3-28e0-4f8e-a1bb-a8bbd07441ce)
+
+
 
 
 
