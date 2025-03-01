@@ -4,3 +4,9 @@ STEP 1 : DOCKER INSTALLATION
 
 DOCKER VERSION 
 ![image](https://github.com/user-attachments/assets/188b9729-4c4e-4c01-b2a2-68a2c734af09)
+
+
+TO SEE DOCKER IMAGES 
+![image](https://github.com/user-attachments/assets/6132c4c6-b557-4678-9adf-c8bbcdb172e7)
+
+
