@@ -16,6 +16,10 @@ docker pull nginx
 ![image](https://github.com/user-attachments/assets/106b88e0-e6c1-4c44-b6a1-11dd57c5421b)
 
 
+
+
+
+
 ![image](https://github.com/user-attachments/assets/709ca04f-1cfa-42be-bca2-22b644104a2b)
 
 
@@ -66,6 +70,9 @@ docker pull nginx
 ![image](https://github.com/user-attachments/assets/af992968-1047-42fb-af14-e43ef9157157)
 
 ![image](https://github.com/user-attachments/assets/3ab58661-14b9-4549-a192-d4b458239da5)
+
+docker login logout 
+![image](https://github.com/user-attachments/assets/534a92dc-ac7b-4e5b-80b7-1a533b9cceb9)
 
 
 
