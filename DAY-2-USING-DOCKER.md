@@ -12,4 +12,8 @@ TO SEE DOCKER IMAGES
 
 ![image](https://github.com/user-attachments/assets/d3dc66a8-bf43-41bc-9ad9-61c02c45ddaf)
 
+docker pull nginx
+![image](https://github.com/user-attachments/assets/106b88e0-e6c1-4c44-b6a1-11dd57c5421b)
+
+
 
